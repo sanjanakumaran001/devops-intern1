@@ -1,148 +1,37 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
 
-body {
-    font-family: Arial, sans-serif;
-    background: #0f172a;
-    color: #f8fafc;
-}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px 8%;
-    border-bottom: 1px solid #334155;
-}
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>Learn and Explore Technology</p>
+    </header>
 
-.logo {
-    font-size: 26px;
-    font-weight: bold;
-    color: #38bdf8;
-}
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
 
-.logo span {
-    color: white;
-}
+    <section class="container">
+        <h2>About Us</h2>
+        <p>
+            Welcome to my first website.
+            This website is created using HTML and CSS.
+        </p>
 
-.version {
-    background: #1e293b;
-    color: #94a3b8;
-    padding: 8px 16px;
-    border-radius: 20px;
-    font-size: 12px;
-}
+        <button>Explore More</button>
+    </section>
 
-.hero {
-    text-align: center;
-    padding: 80px 20px;
-    background: radial-gradient(
-        ellipse at top, #164e63, #0f172a 72%
-    );
-}
+    <footer>
+        <p>Copyright © 2026 My Website</p>
+    </footer>
 
-.tag {
-    color: #4ade80;
-    font-size: 12px;
-    letter-spacing: 2px;
-}
-
-.hero h1 {
-    font-size: 60px;
-    margin: 20px 0;
-}
-
-.hero h1 span {
-    color: #38bdf8;
-}
-
-.hero p {
-    color: #94a3b8;
-    line-height: 1.8;
-    margin-bottom: 25px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 14px 25px;
-    background: #38bdf8;
-    color: #082f49;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 8px;
-}
-
-.btn:hover {
-    background: #7dd3fc;
-}
-
-.services {
-    padding: 50px 8%;
-}
-
-.services h2 {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.card {
-    background: #1e293b;
-    border: 1px solid #334155;
-    padding: 25px;
-    border-radius: 12px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    border-color: #38bdf8;
-}
-
-.icon {
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-.card h3 {
-    margin-bottom: 10px;
-}
-
-.card p {
-    color: #94a3b8;
-    font-size: 14px;
-    line-height: 1.6;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    border-top: 1px solid #334155;
-    color: #94a3b8;
-    font-size: 13px;
-}
-
-@media (max-width: 768px) {
-    .cards {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero h1 {
-        font-size: 42px;
-    }
-}
-
-@media (max-width: 480px) {
-    .cards {
-        grid-template-columns: 1fr;
-    }
-}
+</body>
+</html>
